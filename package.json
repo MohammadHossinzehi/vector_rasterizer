@@ -1,0 +1,17 @@
+{
+  "name": "vector_rasterizer",
+  "version": "1.0.0",
+  "description": "Exact area coverage 2D vector rasterizer in zero dependency JavaScript: SVG paths, Bezier flattening with proven error bounds, stroking with joins and caps, dashing, nonzero and evenodd fills, PNG output.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "rasterize": "bin/rasterize.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node examples/bench.js",
+    "playground": "node examples/serve.js",
+    "demo": "node bin/rasterize.js examples/showcase.svg showcase.png scale=2"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
