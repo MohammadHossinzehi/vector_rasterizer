@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+  <rect x="0" y="0" width="480" height="300" fill="#f7f5f0"/>
+
+  <!-- fill rules: the same pentagram, nonzero and evenodd -->
+  <g fill="#2f4f4f">
+    <path d="M70 20 L99 108 L24 54 L116 54 L41 108 Z"/>
+    <path fill-rule="evenodd" transform="translate(110 0)" d="M70 20 L99 108 L24 54 L116 54 L41 108 Z"/>
+  </g>
+
+  <!-- curves and arcs -->
+  <path d="M260 110 C260 20 360 20 360 65 S460 110 460 20" fill="none" stroke="#dc143c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M290 120 a30 20 30 1 0 60 0" fill="none" stroke="#4169e1" stroke-width="3"/>
+
+  <!-- joins -->
+  <g fill="none" stroke="#228b22" stroke-width="12">
+    <polyline points="30,250 60,170 90,250" stroke-linejoin="miter"/>
+    <polyline points="120,250 150,170 180,250" stroke-linejoin="round"/>
+    <polyline points="210,250 240,170 270,250" stroke-linejoin="bevel"/>
+  </g>
+
+  <!-- dashes and caps -->
+  <g fill="none" stroke="#4b0082" stroke-width="5">
+    <line x1="310" y1="175" x2="460" y2="175" stroke-dasharray="20 8"/>
+    <line x1="310" y1="205" x2="460" y2="205" stroke-dasharray="0 12" stroke-linecap="round"/>
+    <rect x="315" y="225" width="140" height="50" rx="12" stroke-dasharray="14 6 3 6" stroke-dashoffset="4"/>
+  </g>
+
+  <!-- translucency -->
+  <circle cx="420" cy="120" r="28" fill="#ffa500" opacity="0.7"/>
+  <circle cx="445" cy="140" r="28" fill="#4682b4" fill-opacity="0.6"/>
+</svg>
